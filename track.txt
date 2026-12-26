@@ -1,0 +1,3 @@
+26/12/26- Completed project 1
+1.What is a regression tree, how to fit and predict based on data.
+other trees etc
