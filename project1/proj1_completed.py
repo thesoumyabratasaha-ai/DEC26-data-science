@@ -19,12 +19,32 @@ print(prediction)
 print(accuracy_score(Y_test, prediction))   
 print("_ " * 15)
 
-# #challenge was: to find result for three more
-# # ['BaseDecisionTree', 'DecisionTreeClassifier', 'DecisionTreeRegressor', 'ExtraTreeClassifier', 'ExtraTreeRegressor']
+# challenge was: to find result for three more
 
 #ExtraTreeClassifier
 print('ExtraTreeClassifier')
 clf = tree.ExtraTreeClassifier()
+clf = clf.fit(X,Y)
+prediction = clf.predict(X_test)
+print(prediction)
+print(accuracy_score(Y_test, prediction))   
+print("_ " * 15)
+
+#KNeighborsClassifier obtained from documentation of sklearn
+#this is K NEIGHBOURS<supervised> not K means clustering 
+from sklearn.neighbors import KNeighborsClassifier
+print('KNeighborsClassifier')
+clf = KNeighborsClassifier()
+clf = clf.fit(X,Y)
+prediction = clf.predict(X_test)
+print(prediction)
+print(accuracy_score(Y_test, prediction))   
+print("_ " * 15)
+
+# RandomForestClassifier
+from sklearn.ensemble import AdaBoostClassifier, RandomForestClassifier
+print('RandomForestClassifier')
+clf = RandomForestClassifier()
 clf = clf.fit(X,Y)
 prediction = clf.predict(X_test)
 print(prediction)
