@@ -1,5 +1,5 @@
 # DEC26-data-science
-Inspired by project based learnings repo
+Inspired by project based learning repo
 
 Data Science: https://github.com/practical-tutorials/project-based-learning#data-science
 
