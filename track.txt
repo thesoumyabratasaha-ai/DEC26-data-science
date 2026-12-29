@@ -1,4 +1,9 @@
 26/12/26- Completed project 1
 1. What is a descision tree, how to fit and predict based on data, other trees etc
 2. KNN vs K-Means CLustering Algorithm, I covered earler in Andrew NG's Ml course
-3. Perceptrion
+3. Perceptrion-> Bascially one neuron in Neural network (NG's course)
+
+29/12/26 -completed project 2
+1. What is textblob, NLP
+2. Sentiment analysis using textblob
+3. using CSV  library to write data to a csv file
