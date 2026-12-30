@@ -12,3 +12,7 @@ Learn Python For Data Science by Doing Several Projects (video):
 6. Genetic Algorithms
 
 Challenges:
+1. During building Twitter Sentiment Analysis, twitter api which is now X is was no longer free
+used bluesky and atproto as free alternatives, TextBlob as an NLP remained unchanged
+
+2. Could not fix warp and bpr loss functions while building Recommendation Systems
