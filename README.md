@@ -10,3 +10,5 @@ Learn Python For Data Science by Doing Several Projects (video):
 4. Predicting Stock Prices
 5. Deep Dream in TensorFlow
 6. Genetic Algorithms
+
+Challenges:
