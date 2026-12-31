@@ -13,3 +13,7 @@
 1. What is CSR and why is it needed
 2. LightFM: ML library with sample training datasets
 for somereason warp, bpr did not run on my setup, could not resolve it, pusshing it as is
+
+31/12/26- After carefull consultation with my mentor we came
+to the conclusion that data science is not my end goal here 
+hence this project was never completed and discontinues
