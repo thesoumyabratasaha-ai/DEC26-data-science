@@ -16,4 +16,7 @@ Challenges:
 used bluesky and atproto as free alternatives, TextBlob as an NLP remained unchanged
 
 2. Could not fix warp and bpr loss functions while building Recommendation Systems
-instead
+instead i used
+
+3. Had to use mini conda to install and run an ML library
+called LightFm (last version 13.10 i believe?)
